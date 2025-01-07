@@ -1,0 +1,1 @@
+Lien : [ma vidéo !](https://ephec-my.sharepoint.com/personal/he202278_students_ephec_be/_layouts/15/stream.aspx?id=%2Fpersonal%2Fhe202278%5Fstudents%5Fephec%5Fbe%2FDocuments%2Fdev%20II%2F2025%2D01%2D07%2022%2D24%2D57%2Emkv&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E9828101d%2D43a8%2D4ae7%2D9e37%2Dc28bff5ffe08)
